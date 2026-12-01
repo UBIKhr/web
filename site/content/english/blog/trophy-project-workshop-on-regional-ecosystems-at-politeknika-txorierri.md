@@ -3,6 +3,7 @@ title: "TROPHY Project: Workshop on Regional Ecosystems at Politeknika Txorierri
 date: 2026-05-10
 author: UBIK
 draft: true
+image: /images/blog/politeknika.jpg
 type: post
 ---
 On 6 May 2026, TROPHY project partner Politeknika Txorierri in Spain organised a workshop on how regional ecosystems support SMEs, startups and technological transformation.
