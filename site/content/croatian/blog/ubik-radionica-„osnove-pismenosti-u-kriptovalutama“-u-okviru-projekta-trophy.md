@@ -4,7 +4,9 @@ date: 2025-12-02
 author: UBIK
 draft: false
 image: /images/blog/os-radionica.jpg
+tags: ["TROPHY", "edukacija", "radionica", "kriptovalute"]
 type: post
+slug: ubik-radionica-osnove-pismenosti-u-kriptovalutama-u-okviru-projekta-trophy
 ---
 UBIK Vas poziva na besplatnu edukativnu radionicu „Osnove pismenosti u kriptovalutama“, organiziranu u sklopu projekta TROPHY.
 
