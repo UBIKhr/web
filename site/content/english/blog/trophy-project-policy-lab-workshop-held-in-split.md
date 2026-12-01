@@ -3,6 +3,7 @@ title: "TROPHY Project: Policy Lab Workshop Held in Split"
 date: 2026-05-16
 author: UBIK
 draft: true
+image: /images/blog/policy-lab-workshop.jpg
 type: post
 ---
 On 14 May 2026, UBIK held an on-site Policy Lab workshop in Split within the TROPHY project.
