@@ -55,6 +55,16 @@
   <url>
     <loc>/tags/bootcamp/</loc>
     <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/bootcamp/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/bootcamp/"
+                />
   </url>
   
   <url>
@@ -105,6 +115,21 @@
                 hreflang="hr"
                 href="/tags/trophy/"
                 />
+  </url>
+  
+  <url>
+    <loc>/tags/kriptovalute/</loc>
+    <lastmod>2025-12-02T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/blog/ubik-radionica-osnove-pismenosti-u-kriptovalutama-u-okviru-projekta-trophy/</loc>
+    <lastmod>2025-12-02T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/radionica/</loc>
+    <lastmod>2025-12-02T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -515,11 +540,6 @@
   <url>
     <loc>/tags/zeljko-ivankovic/</loc>
     <lastmod>2021-03-19T10:27:17+06:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/tags/kriptovalute/</loc>
-    <lastmod>2021-01-27T00:00:00+00:00</lastmod>
   </url>
   
   <url>

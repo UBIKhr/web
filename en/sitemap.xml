@@ -3,6 +3,21 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>/en/tags/blockchain/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/blockchain/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/blockchain/"
+                />
+  </url>
+  
+  <url>
     <loc>/en/blog/</loc>
     <lastmod>2025-12-04T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -18,7 +33,27 @@
   </url>
   
   <url>
+    <loc>/en/tags/bootcamp/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/bootcamp/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/bootcamp/"
+                />
+  </url>
+  
+  <url>
     <loc>/en/tags/education/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/en/blog/the-trophy-project-successful-completion-of-the-first-blockchain-bootcamp-2025/</loc>
     <lastmod>2025-12-04T00:00:00+00:00</lastmod>
   </url>
   
@@ -284,21 +319,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="/en/tags/trf/"
-                />
-  </url>
-  
-  <url>
-    <loc>/en/tags/blockchain/</loc>
-    <lastmod>2022-06-07T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/blockchain/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/blockchain/"
                 />
   </url>
   
