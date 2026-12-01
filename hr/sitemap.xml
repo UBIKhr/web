@@ -4,7 +4,7 @@
   
   <url>
     <loc>/blog/</loc>
-    <lastmod>2025-12-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -14,6 +14,66 @@
                 rel="alternate"
                 hreflang="hr"
                 href="/blog/"
+                />
+  </url>
+  
+  <url>
+    <loc>/tags/ekosustavi/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/blog/projekt-trophy-radionica-o-regionalnim-ekosustavima-na-politeknici-txorierri/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/radionica/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/"
+                />
+  </url>
+  
+  <url>
+    <loc>/tags/trophy/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/trophy/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/trophy/"
+                />
+  </url>
+  
+  <url>
+    <loc>/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/"
                 />
   </url>
   
@@ -40,51 +100,6 @@
   <url>
     <loc>/blog/deep-tech-intro-program-2025-u-okviru-projekta-trophy-napredne-tehnologije-u-fokusu/</loc>
     <lastmod>2025-12-17T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/tags/</loc>
-    <lastmod>2025-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/"
-                />
-  </url>
-  
-  <url>
-    <loc>/tags/trophy/</loc>
-    <lastmod>2025-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/trophy/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/trophy/"
-                />
-  </url>
-  
-  <url>
-    <loc>/</loc>
-    <lastmod>2025-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/"
-                />
   </url>
   
   <url>
@@ -144,11 +159,6 @@
   
   <url>
     <loc>/blog/ubik-radionica-osnove-pismenosti-u-kriptovalutama-u-okviru-projekta-trophy/</loc>
-    <lastmod>2025-12-02T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/tags/radionica/</loc>
     <lastmod>2025-12-02T00:00:00+00:00</lastmod>
   </url>
   
