@@ -2,8 +2,9 @@
 title: "Projekt TROPHY: UBIK i Alice in Blockchains održali meetup u Splitu"
 date: 2026-09-15
 author: UBIK
-draft: true
-image: /images/blog/screenshot-2026-11-25-at-12.08.52.png
+draft: false
+image: /images/blog/trophy-meetup-split-2026.png
+tags: ["TROPHY", "meetup", "Split", "AI", "event"]
 type: post
 ---
 Dana 11. rujna 2026. UBIK je u Tehnološkom parku Split, u sklopu InnovateSplit 2026, održao TROPHY meetup sa zajednicom Alice in Blockchains. Meetup je okupio dvije ključne hrvatske Web3 zajednice.
@@ -12,11 +13,12 @@ Tema razgovora bila je kamo se blockchain kreće nakon što splasne hype i što 
 
 U razgovoru su sudjelovali:
 
-* Belma Gutlić Bruner, suosnivačica Alice in Blockchains i bivša VP of Engineering u ChainSafeu 
+* Belma Gutlić Bruner, suosnivačica Alice in Blockchains i bivša VP of Engineering u ChainSafeu
 * Filip Šaravanja, predsjednik UBIK-a
 * Matija Luketin, Superteam Balkan (Solana ekosustav)
 * Davor Aničić, suosnivač i izvršni direktor Velebit AI-ja
-* Razgovor je moderirala Matea Perić, Customer Strategy u Tenderlyju i predsjednica Alice in Blockchains.
+
+Razgovor je moderirala Matea Perić, Customer Strategy u Tenderlyju i predsjednica Alice in Blockchains.
 
 Rasprava je obuhvatila trenutačni odnos dviju tehnologija, pitanja privatnosti i centralizacije, AI agente i plaćanja, uključujući standard x402, te preporuke developerima za idućih šest mjeseci. Publika je kroz pitanja dizanjem ruku sudjelovala u raspravi, među ostalim i o tome bi li AI agentu dala pristup novčaniku.
 
@@ -28,4 +30,4 @@ Povjerenje prema agentima ne mora biti sve ili ništa. Pametni ugovori omogućuj
 
 Otvorena su ostala i važna pitanja. Standardom x402 danas upravlja zaklada među čijim su članovima najveće kartične mreže i tehnološke kompanije, pa otvoreno upravljanje infrastrukturom za plaćanja agenata zaslužuje pažnju dok se ona još gradi. Nejasno je i tko odgovara kada agent pošalje sredstva na pogrešnu adresu te kako se pravila o poznavanju klijenta (KYC) i sprječavanju pranja novca primjenjuju na agente. Regulatori i industrija trebali bi ta pitanja riješiti prije nego što plaćanja agenata postanu masovna.
 
-Projekt TROPHY sufinanciran je iz programa Erasmus+ Europske unije. Više informacija dostupno je na: [https://trophy.fon.bg.ac.rs](https://trophy.fon.bg.ac.rs/)
+Projekt TROPHY sufinanciran je iz programa Erasmus+ Europske unije. Više informacija dostupno je na: <https://trophy.fon.bg.ac.rs/>
