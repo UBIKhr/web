@@ -2,8 +2,9 @@
 title: "TROPHY Project: Policy Lab panel at Money Motion"
 date: 2026-03-15
 author: UBIK
-draft: true
+draft: false
 image: /images/blog/policy-lab-momo.jpg
+tags: ["TROPHY", "Policy Lab", "regulation", "MiCA", "event"]
 type: post
 ---
 On 12 March 2026, the panel "Policy Lab: Unlocking the Tech Pipeline for the Future" took place on the FinTech 2030 stage of the Money Motion conference in Zagreb, opening the Policy Lab of the TROPHY project.
