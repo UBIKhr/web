@@ -4,7 +4,7 @@
   
   <url>
     <loc>/en/blog/</loc>
-    <lastmod>2025-12-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="hr"
@@ -15,6 +15,66 @@
                 hreflang="en"
                 href="/en/blog/"
                 />
+  </url>
+  
+  <url>
+    <loc>/en/tags/ecosystems/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/en/tags/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/tags/trophy/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/trophy/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/trophy/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/blog/trophy-project-workshop-on-regional-ecosystems-at-politeknika-txorierri/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/en/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/tags/workshop/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -40,51 +100,6 @@
   <url>
     <loc>/en/blog/project-trophy-deep-tech-intro-program-2025/</loc>
     <lastmod>2025-12-17T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/en/tags/</loc>
-    <lastmod>2025-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/"
-                />
-  </url>
-  
-  <url>
-    <loc>/en/tags/trophy/</loc>
-    <lastmod>2025-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/trophy/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/trophy/"
-                />
-  </url>
-  
-  <url>
-    <loc>/en/</loc>
-    <lastmod>2025-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/"
-                />
   </url>
   
   <url>
@@ -139,11 +154,6 @@
   
   <url>
     <loc>/en/blog/ubik-workshop-fundamentals-of-cryptocurrency-literacy-within-the-trophy-project/</loc>
-    <lastmod>2025-12-02T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/en/tags/workshop/</loc>
     <lastmod>2025-12-02T00:00:00+00:00</lastmod>
   </url>
   
