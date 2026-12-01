@@ -78,6 +78,71 @@
   </url>
   
   <url>
+    <loc>/en/tags/event/</loc>
+    <lastmod>2026-03-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/event/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/event/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/tags/mica/</loc>
+    <lastmod>2026-03-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/mica/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/mica/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/tags/policy-lab/</loc>
+    <lastmod>2026-03-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/policy-lab/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/policy-lab/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/tags/regulation/</loc>
+    <lastmod>2026-03-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/regulation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/regulation/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/blog/trophy-project-policy-lab-panel-at-money-motion/</loc>
+    <lastmod>2026-03-15T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>/en/tags/deep-tech/</loc>
     <lastmod>2025-12-17T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -179,51 +244,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="/en/tags/aml/"
-                />
-  </url>
-  
-  <url>
-    <loc>/en/tags/event/</loc>
-    <lastmod>2022-11-04T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/event/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/event/"
-                />
-  </url>
-  
-  <url>
-    <loc>/en/tags/mica/</loc>
-    <lastmod>2022-11-04T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/mica/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/mica/"
-                />
-  </url>
-  
-  <url>
-    <loc>/en/tags/regulation/</loc>
-    <lastmod>2022-11-04T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/regulation/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/regulation/"
                 />
   </url>
   
