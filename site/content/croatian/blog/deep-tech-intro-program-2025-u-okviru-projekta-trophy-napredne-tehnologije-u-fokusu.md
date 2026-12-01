@@ -4,6 +4,7 @@ date: 2025-12-17
 author: UBIK
 draft: false
 image: /images/blog/deep-tech-intro-2025.jpg
+tags: ["TROPHY", "deep tech", "edukacija"]
 type: post
 ---
 Program Deep Tech Intro 2025, koji organiziraju Sveučilište u Beogradu, Fakultet organizacijskih znanosti, i Centre for Research & Technology Hellas (CERTH) u okviru EIT HEI projekta TROPHY, trenutačno je u tijeku i ulazi u završnu fazu provedbe.
@@ -12,13 +13,13 @@ Program je namijenjen nastavnom osoblju i studentima te pruža strukturirani uvo
 
 Predavači i suradnici uključuju:
 
-* prof. dr. Zoricu Bogdanović (FON) - osnove deep tech područja
-* dr. Anu Miličević (FON) - radionica design thinkinga
-* prof. dr. Sašu Milića (Institut „Nikola Tesla“) - neuronske mreže (samostalni modul)
-* Nikosa Tsalikidisa (CERTH) - digitalni blizanci i primjene u energetici
-* Aggeliki Veliskaki (CERTH) - platforme digitalnih blizanaca i studije slučaja
-* dr. Aristeidisa Mystakidisa (CERTH) - integracija i implementacija strojnog učenja
-* dr. Mariju Janković (CERTH) - usklađenost s AI Act regulativom i pouzdani AI sustavi
+* prof. dr. Zoricu Bogdanović (FON): osnove deep tech područja
+* dr. Anu Miličević (FON): radionica design thinkinga
+* prof. dr. Sašu Milića (Institut „Nikola Tesla“): neuronske mreže (samostalni modul)
+* Nikosa Tsalikidisa (CERTH): digitalni blizanci i primjene u energetici
+* Aggeliki Veliskaki (CERTH): platforme digitalnih blizanaca i studije slučaja
+* dr. Aristeidisa Mystakidisa (CERTH): integracija i implementacija strojnog učenja
+* dr. Mariju Janković (CERTH): usklađenost s AI Act regulativom i pouzdani AI sustavi
 
 Sva predavanja, snimke i materijali dostupni su putem Moodle platforme, što sudionicima omogućuje praćenje programa vlastitim tempom.
 
