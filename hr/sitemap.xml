@@ -38,6 +38,51 @@
   </url>
   
   <url>
+    <loc>/tags/edukacija/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/ljetna-%C5%A1kola/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/blog/ljetna-%C5%A1kola-e-business-technologies-2025-u-okviru-projekta-trophy/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/"
+                />
+  </url>
+  
+  <url>
+    <loc>/tags/trophy/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/trophy/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/trophy/"
+                />
+  </url>
+  
+  <url>
     <loc>/blog/ubik-partner-u-projektu-trophy-za-razvoj-liderstva-u-podru%C4%8Dju-deep-tehnologija/</loc>
     <lastmod>2025-07-01T00:00:00+00:00</lastmod>
   </url>
@@ -104,21 +149,6 @@
                 rel="alternate"
                 hreflang="hr"
                 href="/tags/regulation/"
-                />
-  </url>
-  
-  <url>
-    <loc>/tags/</loc>
-    <lastmod>2022-11-04T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/"
                 />
   </url>
   
@@ -385,11 +415,6 @@
   <url>
     <loc>/blog/faq_porez/</loc>
     <lastmod>2022-02-22T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/tags/edukacija/</loc>
-    <lastmod>2022-02-16T00:00:00+00:00</lastmod>
   </url>
   
   <url>

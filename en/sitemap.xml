@@ -3,6 +3,81 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>/en/blog/</loc>
+    <lastmod>2025-07-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/blog/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/blog/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/tags/deep-tech/</loc>
+    <lastmod>2025-07-01T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/en/tags/eit-hei/</loc>
+    <lastmod>2025-07-01T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/en/tags/</loc>
+    <lastmod>2025-07-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/tags/trophy/</loc>
+    <lastmod>2025-07-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/trophy/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/trophy/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/blog/ubik-as-a-partner-in-the-trophy-project-for-advancing-deep-tech-leadership/</loc>
+    <lastmod>2025-07-01T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/en/</loc>
+    <lastmod>2025-07-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/"
+                />
+  </url>
+  
+  <url>
     <loc>/en/tags/aml/</loc>
     <lastmod>2022-11-04T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -14,21 +89,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="/en/tags/aml/"
-                />
-  </url>
-  
-  <url>
-    <loc>/en/blog/</loc>
-    <lastmod>2022-11-04T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/blog/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/blog/"
                 />
   </url>
   
@@ -78,21 +138,6 @@
   </url>
   
   <url>
-    <loc>/en/tags/</loc>
-    <lastmod>2022-11-04T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/"
-                />
-  </url>
-  
-  <url>
     <loc>/en/tags/tfr/</loc>
     <lastmod>2022-11-04T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -119,21 +164,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="/en/blog/ubik-regulatorni-meetup/"
-                />
-  </url>
-  
-  <url>
-    <loc>/en/</loc>
-    <lastmod>2022-11-04T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/"
                 />
   </url>
   
