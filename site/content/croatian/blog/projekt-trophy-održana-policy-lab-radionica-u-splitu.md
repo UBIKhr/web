@@ -2,8 +2,9 @@
 title: "Projekt TROPHY: Održana Policy Lab radionica u Splitu"
 date: 2026-05-16
 author: UBIK
-draft: true
+draft: false
 image: /images/blog/policy-lab-workshop.jpg
+tags: ["TROPHY", "Policy Lab", "radionica", "Split"]
 type: post
 ---
 Dana 14. svibnja 2026. UBIK je u Splitu održao Policy Lab radionicu u okviru projekta TROPHY.
@@ -24,4 +25,4 @@ Teme su obuhvatile:
 
 Prepreke koje su sudionici prepoznali dodatno će se provjeriti u odnosu na važeće propise i kroz daljnje uključivanje dionika.
 
-Projekt TROPHY sufinanciran je iz programa Erasmus+ Europske unije. Više informacija dostupno je na: https://trophy.fon.bg.ac.rs/
+Projekt TROPHY sufinanciran je iz programa Erasmus+ Europske unije. Više informacija dostupno je na: <https://trophy.fon.bg.ac.rs/>
