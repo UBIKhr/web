@@ -3,6 +3,7 @@ title: "Projekt TROPHY: Održana Policy Lab radionica u Splitu"
 date: 2026-05-16
 author: UBIK
 draft: true
+image: /images/blog/policy-lab-workshop.jpg
 type: post
 ---
 Dana 14. svibnja 2026. UBIK je u Splitu održao Policy Lab radionicu u okviru projekta TROPHY.
