@@ -35,42 +35,6 @@
     </item>
     
     <item>
-      <title>event</title>
-      <link>/en/tags/event/</link>
-      <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
-      
-      <guid>/en/tags/event/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>MiCA</title>
-      <link>/en/tags/mica/</link>
-      <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
-      
-      <guid>/en/tags/mica/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Policy Lab</title>
-      <link>/en/tags/policy-lab/</link>
-      <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
-      
-      <guid>/en/tags/policy-lab/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Regulation</title>
-      <link>/en/tags/regulation/</link>
-      <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
-      
-      <guid>/en/tags/regulation/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>deep tech</title>
       <link>/en/tags/deep-tech/</link>
       <pubDate>Wed, 17 Dec 2025 00:00:00 +0000</pubDate>
@@ -139,6 +103,33 @@
       <pubDate>Fri, 04 Nov 2022 00:00:00 +0000</pubDate>
       
       <guid>/en/tags/aml/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>event</title>
+      <link>/en/tags/event/</link>
+      <pubDate>Fri, 04 Nov 2022 00:00:00 +0000</pubDate>
+      
+      <guid>/en/tags/event/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>MiCA</title>
+      <link>/en/tags/mica/</link>
+      <pubDate>Fri, 04 Nov 2022 00:00:00 +0000</pubDate>
+      
+      <guid>/en/tags/mica/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Regulation</title>
+      <link>/en/tags/regulation/</link>
+      <pubDate>Fri, 04 Nov 2022 00:00:00 +0000</pubDate>
+      
+      <guid>/en/tags/regulation/</guid>
       <description></description>
     </item>
     
