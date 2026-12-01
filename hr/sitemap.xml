@@ -3,8 +3,23 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>/tags/ai/</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/ai/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/ai/"
+                />
+  </url>
+  
+  <url>
     <loc>/blog/</loc>
-    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -18,23 +33,58 @@
   </url>
   
   <url>
-    <loc>/tags/ekosustavi/</loc>
-    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <loc>/tags/event/</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/event/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/event/"
+                />
   </url>
   
   <url>
-    <loc>/blog/projekt-trophy-radionica-o-regionalnim-ekosustavima-na-politeknici-txorierri/</loc>
-    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <loc>/tags/meetup/</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/meetup/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/meetup/"
+                />
   </url>
   
   <url>
-    <loc>/tags/radionica/</loc>
-    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <loc>/blog/projekt-trophy-ubik-i-alice-in-blockchains-odr%C5%BEali-meetup-u-splitu/</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/split/</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/split/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/split/"
+                />
   </url>
   
   <url>
     <loc>/tags/</loc>
-    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -49,7 +99,7 @@
   
   <url>
     <loc>/tags/trophy/</loc>
-    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -64,7 +114,7 @@
   
   <url>
     <loc>/</loc>
-    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -78,18 +128,38 @@
   </url>
   
   <url>
-    <loc>/tags/event/</loc>
-    <lastmod>2026-03-15T00:00:00+00:00</lastmod>
+    <loc>/tags/policy-lab/</loc>
+    <lastmod>2026-05-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/en/tags/event/"
+                href="/en/tags/policy-lab/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="hr"
-                href="/tags/event/"
+                href="/tags/policy-lab/"
                 />
+  </url>
+  
+  <url>
+    <loc>/blog/projekt-trophy-odr%C5%BEana-policy-lab-radionica-u-splitu/</loc>
+    <lastmod>2026-05-16T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/radionica/</loc>
+    <lastmod>2026-05-16T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/ekosustavi/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/blog/projekt-trophy-radionica-o-regionalnim-ekosustavima-na-politeknici-txorierri/</loc>
+    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -105,11 +175,6 @@
                 hreflang="hr"
                 href="/tags/mica/"
                 />
-  </url>
-  
-  <url>
-    <loc>/tags/policy-lab/</loc>
-    <lastmod>2026-03-15T00:00:00+00:00</lastmod>
   </url>
   
   <url>
