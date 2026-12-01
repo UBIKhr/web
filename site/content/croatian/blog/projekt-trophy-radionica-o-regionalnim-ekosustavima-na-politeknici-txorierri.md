@@ -2,8 +2,9 @@
 title: "Projekt TROPHY: Radionica o regionalnim ekosustavima na Politeknici Txorierri"
 date: 2026-05-10
 author: UBIK
-draft: true
+draft: false
 image: /images/blog/politeknika.jpg
+tags: ["TROPHY", "radionica", "ekosustavi"]
 type: post
 ---
 Dana 6. svibnja 2026. partner na projektu TROPHY, Politeknika Txorierri iz Španjolske, organizirao je radionicu o tome kako regionalni ekosustavi podupiru mala i srednja poduzeća, startupe i tehnološku transformaciju.
@@ -25,4 +26,4 @@ Zaključci radionice ističu:
 
 Ovi primjeri mogu poslužiti kao smjernice za institucionalnu podršku i buduće preporuke u okviru projekta TROPHY.
 
-Projekt TROPHY sufinanciran je iz programa Erasmus+ Europske unije. Više informacija dostupno je na: https://trophy.fon.bg.ac.rs/<https://trophy.fon.bg.ac.rs/>
+Projekt TROPHY sufinanciran je iz programa Erasmus+ Europske unije. Više informacija dostupno je na: <https://trophy.fon.bg.ac.rs/>
