@@ -4,6 +4,7 @@ date: 2025-12-17
 author: UBIK
 draft: false
 image: /images/blog/deep-tech-intro-2025.jpg
+tags: ["TROPHY", "deep tech", "education"]
 type: post
 ---
 The Deep Tech Intro Program 2025, organized by the University of Belgrade, Faculty of Organizational Sciences, and Centre for Research & Technology Hellas (CERTH) within the EIT HEI project TROPHY, is currently in progress and approaching its final phase.
@@ -12,13 +13,13 @@ Designed for academic staff and students, the program offers a structured introd
 
 Lecturers and contributors include:
 
-* Prof. Dr. Zorica Bogdanovic (FON) - deep tech fundamentals
-* Dr. Ana Milicevic (FON) - design thinking workshop
-* Prof. Dr. Sasa Milic (Electrical Engineering Institute “Nikola Tesla”) - neural networks, self-paced module
-* Nikos Tsalikidis (CERTH) - digital twins and energy-related applications
-* Aggeliki Veliskaki (CERTH) - digital twin platforms and case studies
-* Dr. Aristeidis Mystakidis (CERTH) - machine learning integration and deployment
-* Dr. Marija Jankovic (CERTH) - AI Act compliance and trustworthy AI systems
+* Prof. Dr. Zorica Bogdanović (FON): deep tech fundamentals
+* Dr. Ana Miličević (FON): design thinking workshop
+* Prof. Dr. Saša Milić (Electrical Engineering Institute “Nikola Tesla”): neural networks (self-paced module)
+* Nikos Tsalikidis (CERTH): digital twins and energy-related applications
+* Aggeliki Veliskaki (CERTH): digital twin platforms and case studies
+* Dr. Aristeidis Mystakidis (CERTH): machine learning integration and deployment
+* Dr. Marija Janković (CERTH): AI Act compliance and trustworthy AI systems
 
 All lectures, recordings, and materials are available via Moodle, allowing participants to follow the program at their own pace.
 
