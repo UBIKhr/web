@@ -2,8 +2,9 @@
 title: "TROPHY Project: UBIK and Alice in Blockchains hold a meetup in Split"
 date: 2026-09-15
 author: UBIK
-draft: true
-image: /images/blog/screenshot-2026-11-25-at-12.08.52.png
+draft: false
+image: /images/blog/trophy-meetup-split-2026.png
+tags: ["TROPHY", "meetup", "Split", "AI", "event"]
 type: post
 ---
 On 11 September 2026, UBIK held a TROPHY meetup with the Alice in Blockchains community at the Split Technology Park, as part of InnovateSplit 2026. The meetup brought together two key Croatian Web3 communities.
@@ -16,7 +17,8 @@ The speakers were:
 * Filip Šaravanja, President of UBIK
 * Matija Luketin, Superteam Balkan (Solana ecosystem)
 * Davor Aničić, co-founder and CEO of Velebit AI
-* The conversation was moderated by Matea Perić, Customer Strategy at Tenderly and President of Alice in Blockchains.
+
+The conversation was moderated by Matea Perić, Customer Strategy at Tenderly and President of Alice in Blockchains.
 
 The discussion covered the current relationship between the two technologies, privacy and centralisation, AI agents and payments, including the x402 standard, and advice for developers for the next six months. The audience took part through show-of-hands questions, including whether they would give an AI agent access to their wallet.
 
