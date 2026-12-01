@@ -2,8 +2,9 @@
 title: "TROPHY Project: Workshop on Regional Ecosystems at Politeknika Txorierri"
 date: 2026-05-10
 author: UBIK
-draft: true
+draft: false
 image: /images/blog/politeknika.jpg
+tags: ["TROPHY", "workshop", "ecosystems"]
 type: post
 ---
 On 6 May 2026, TROPHY project partner Politeknika Txorierri in Spain organised a workshop on how regional ecosystems support SMEs, startups and technological transformation.
@@ -25,4 +26,4 @@ The conclusions highlight:
 
 These examples can inform institutional support and future recommendations within the TROPHY project.
 
-The TROPHY project is co-funded by the Erasmus+ programme of the European Union. More information is available at: https://trophy.fon.bg.ac.rs/<https://trophy.fon.bg.ac.rs/>
+The TROPHY project is co-funded by the Erasmus+ programme of the European Union. More information is available at: <https://trophy.fon.bg.ac.rs/>
