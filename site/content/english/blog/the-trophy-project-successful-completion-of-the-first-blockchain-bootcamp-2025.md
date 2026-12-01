@@ -4,6 +4,7 @@ date: 2025-12-04
 author: UBIK
 draft: false
 image: /images/blog/bootcamp-2025.jpg
+tags: ["TROPHY", "blockchain", "education", "bootcamp"]
 type: post
 ---
 In July, the TROPHY project successfully delivered the first edition of the Blockchain Bootcamp 2025, providing students with hands-on experience in Solidity, smart contracts, and decentralized applications.
@@ -21,4 +22,4 @@ The program covers key areas:
 
 As a project partner, UBIK contributes to activities aimed at strengthening digital and entrepreneurial competencies while promoting the adoption of advanced technologies within the broader community.
 
-More information is available at: <https://lnkd.in/difvCGhF>
+More information is available at: <https://bc.elab.fon.bg.ac.rs/bootcamp/>
