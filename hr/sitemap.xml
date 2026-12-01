@@ -273,6 +273,21 @@
   </url>
   
   <url>
+    <loc>/tags/eit-hei/</loc>
+    <lastmod>2025-07-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/eit-hei/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/eit-hei/"
+                />
+  </url>
+  
+  <url>
     <loc>/blog/ubik-partner-u-projektu-trophy-za-razvoj-liderstva-u-podru%C4%8Dju-deep-tehnologija/</loc>
     <lastmod>2025-07-01T00:00:00+00:00</lastmod>
   </url>
