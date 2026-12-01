@@ -128,17 +128,37 @@
   </url>
   
   <url>
+    <loc>/en/tags/policy-lab/</loc>
+    <lastmod>2026-05-16T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/policy-lab/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/policy-lab/"
+                />
+  </url>
+  
+  <url>
+    <loc>/en/blog/trophy-project-policy-lab-workshop-held-in-split/</loc>
+    <lastmod>2026-05-16T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/en/tags/workshop/</loc>
+    <lastmod>2026-05-16T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>/en/tags/ecosystems/</loc>
     <lastmod>2026-05-10T00:00:00+00:00</lastmod>
   </url>
   
   <url>
     <loc>/en/blog/trophy-project-workshop-on-regional-ecosystems-at-politeknika-txorierri/</loc>
-    <lastmod>2026-05-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/en/tags/workshop/</loc>
     <lastmod>2026-05-10T00:00:00+00:00</lastmod>
   </url>
   
@@ -154,21 +174,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="/en/tags/mica/"
-                />
-  </url>
-  
-  <url>
-    <loc>/en/tags/policy-lab/</loc>
-    <lastmod>2026-03-15T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/policy-lab/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/policy-lab/"
                 />
   </url>
   
