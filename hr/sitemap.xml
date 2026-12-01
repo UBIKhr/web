@@ -38,6 +38,26 @@
   </url>
   
   <url>
+    <loc>/tags/blockchain/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/en/tags/blockchain/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="hr"
+                href="/tags/blockchain/"
+                />
+  </url>
+  
+  <url>
+    <loc>/tags/bootcamp/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>/tags/edukacija/</loc>
     <lastmod>2025-12-04T00:00:00+00:00</lastmod>
   </url>
@@ -49,6 +69,11 @@
   
   <url>
     <loc>/blog/ljetna-%C5%A1kola-e-business-technologies-2025-u-okviru-projekta-trophy/</loc>
+    <lastmod>2025-12-04T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/blog/projekt-trophy-uspje%C5%A1no-provedeno-prvo-izdanje-blockchain-bootcampa-2025/</loc>
     <lastmod>2025-12-04T00:00:00+00:00</lastmod>
   </url>
   
@@ -284,21 +309,6 @@
                 rel="alternate"
                 hreflang="hr"
                 href="/tags/trf/"
-                />
-  </url>
-  
-  <url>
-    <loc>/tags/blockchain/</loc>
-    <lastmod>2022-04-07T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/en/tags/blockchain/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="hr"
-                href="/tags/blockchain/"
                 />
   </url>
   
