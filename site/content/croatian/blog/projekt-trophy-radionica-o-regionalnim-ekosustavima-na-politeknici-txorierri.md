@@ -3,6 +3,7 @@ title: "Projekt TROPHY: Radionica o regionalnim ekosustavima na Politeknici Txor
 date: 2026-05-10
 author: UBIK
 draft: true
+image: /images/blog/politeknika.jpg
 type: post
 ---
 Dana 6. svibnja 2026. partner na projektu TROPHY, Politeknika Txorierri iz Španjolske, organizirao je radionicu o tome kako regionalni ekosustavi podupiru mala i srednja poduzeća, startupe i tehnološku transformaciju.
